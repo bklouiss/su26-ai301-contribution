@@ -1,4 +1,4 @@
-# Contribution [#]: [Issue Title]
+# Contribution [#2850]: [Stack pointer checks do not handle an underflow of 0]
 
 **Contribution Number:** #2850
 **Student:** Brandon Louissaint  
